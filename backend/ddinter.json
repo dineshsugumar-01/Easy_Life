@@ -1,0 +1,212 @@
+[
+  {
+    "drug_a": "lisinopril",
+    "drug_b": "spironolactone",
+    "severity": "Major",
+    "description": "Concurrent use of ACE inhibitors and potassium-sparing diuretics may result in hyperkalemia (dangerously high potassium levels).",
+    "management": "Monitor serum potassium levels closely. Consider dose adjustment or alternative therapy. Avoid potassium supplements."
+  },
+  {
+    "drug_a": "lisinopril",
+    "drug_b": "potassium chloride",
+    "severity": "Major",
+    "description": "ACE inhibitors reduce potassium excretion. Adding potassium supplements significantly increases the risk of life-threatening hyperkalemia.",
+    "management": "Avoid concurrent use if possible. If necessary, monitor potassium levels frequently."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "aspirin",
+    "severity": "Major",
+    "description": "Combined use significantly increases the risk of major bleeding events, including gastrointestinal and intracranial hemorrhage.",
+    "management": "Avoid combination unless specifically indicated (e.g., mechanical heart valve). Monitor INR closely and watch for signs of bleeding."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "ibuprofen",
+    "severity": "Major",
+    "description": "NSAIDs increase the anticoagulant effect of warfarin and damage the GI mucosa, dramatically increasing bleeding risk.",
+    "management": "Avoid NSAIDs if possible. Use acetaminophen for pain relief. If unavoidable, monitor INR frequently and use gastroprotection."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "amoxicillin",
+    "severity": "Moderate",
+    "description": "Some antibiotics may enhance the anticoagulant effect of warfarin by disrupting gut flora that produce vitamin K.",
+    "management": "Monitor INR more frequently during and shortly after antibiotic therapy. Adjust warfarin dose as needed."
+  },
+  {
+    "drug_a": "metformin",
+    "drug_b": "iodinated contrast",
+    "severity": "Major",
+    "description": "Iodinated contrast media can cause acute kidney injury, which impairs metformin clearance and may result in life-threatening lactic acidosis.",
+    "management": "Withhold metformin 48 hours before and after contrast administration. Check renal function before resuming."
+  },
+  {
+    "drug_a": "atorvastatin",
+    "drug_b": "clarithromycin",
+    "severity": "Major",
+    "description": "Clarithromycin is a strong CYP3A4 inhibitor that significantly increases statin blood levels, raising the risk of rhabdomyolysis (muscle breakdown).",
+    "management": "Temporarily discontinue the statin during clarithromycin therapy, or switch to azithromycin which does not interact."
+  },
+  {
+    "drug_a": "atorvastatin",
+    "drug_b": "gemfibrozil",
+    "severity": "Major",
+    "description": "Gemfibrozil inhibits statin metabolism and glucuronidation, greatly increasing the risk of myopathy and rhabdomyolysis.",
+    "management": "Avoid this combination. If a fibrate is needed, use fenofibrate instead which has a lower interaction risk."
+  },
+  {
+    "drug_a": "simvastatin",
+    "drug_b": "amlodipine",
+    "severity": "Moderate",
+    "description": "Amlodipine increases simvastatin exposure by approximately 1.5-fold, increasing the risk of myopathy.",
+    "management": "Limit simvastatin dose to 20 mg/day when used with amlodipine. Monitor for muscle pain or weakness."
+  },
+  {
+    "drug_a": "sildenafil",
+    "drug_b": "nitroglycerin",
+    "severity": "Major",
+    "description": "PDE5 inhibitors potentiate the hypotensive effects of nitrates, potentially causing fatal cardiovascular collapse.",
+    "management": "This combination is CONTRAINDICATED. Do not administer nitrates within 24 hours of sildenafil (48 hours for tadalafil)."
+  },
+  {
+    "drug_a": "sildenafil",
+    "drug_b": "isosorbide mononitrate",
+    "severity": "Major",
+    "description": "Severe additive hypotension may occur. Nitrates and PDE5 inhibitors both relax vascular smooth muscle via the NO-cGMP pathway.",
+    "management": "CONTRAINDICATED. Never combine PDE5 inhibitors with any form of nitrate therapy."
+  },
+  {
+    "drug_a": "clopidogrel",
+    "drug_b": "omeprazole",
+    "severity": "Moderate",
+    "description": "Omeprazole inhibits CYP2C19, which is required to convert clopidogrel to its active metabolite, reducing its antiplatelet efficacy.",
+    "management": "Use pantoprazole or famotidine instead as they do not significantly inhibit CYP2C19."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "amiodarone",
+    "severity": "Major",
+    "description": "Amiodarone increases digoxin serum concentrations by 70-100%, significantly increasing the risk of digoxin toxicity (arrhythmias, nausea, visual disturbances).",
+    "management": "Reduce digoxin dose by 50% when initiating amiodarone. Monitor digoxin levels and ECG closely."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "verapamil",
+    "severity": "Major",
+    "description": "Verapamil increases digoxin levels by 50-75% and both drugs slow AV conduction, increasing risk of bradycardia and heart block.",
+    "management": "Reduce digoxin dose by 33-50%. Monitor heart rate, ECG, and digoxin levels."
+  },
+  {
+    "drug_a": "methotrexate",
+    "drug_b": "trimethoprim",
+    "severity": "Major",
+    "description": "Both drugs inhibit folate metabolism. Concurrent use dramatically increases the risk of pancytopenia and bone marrow suppression.",
+    "management": "Avoid combination when possible. If unavoidable, monitor CBC frequently and consider leucovorin rescue."
+  },
+  {
+    "drug_a": "fluoxetine",
+    "drug_b": "tramadol",
+    "severity": "Major",
+    "description": "SSRIs combined with serotonergic opioids significantly increase the risk of serotonin syndrome (agitation, hyperthermia, tremor, myoclonus).",
+    "management": "Avoid combination if possible. If used together, monitor closely for signs of serotonin syndrome. Start with lowest doses."
+  },
+  {
+    "drug_a": "fluoxetine",
+    "drug_b": "linezolid",
+    "severity": "Major",
+    "description": "Linezolid is a non-selective MAO inhibitor. Combining with SSRIs creates high risk of life-threatening serotonin syndrome.",
+    "management": "CONTRAINDICATED. Discontinue SSRI at least 5 weeks before linezolid (due to fluoxetine's long half-life). Use alternative antibiotics."
+  },
+  {
+    "drug_a": "ciprofloxacin",
+    "drug_b": "tizanidine",
+    "severity": "Major",
+    "description": "Ciprofloxacin is a potent CYP1A2 inhibitor that increases tizanidine levels 10-fold, causing severe hypotension and excessive sedation.",
+    "management": "CONTRAINDICATED. Do not co-administer. Use an alternative antibiotic or muscle relaxant."
+  },
+  {
+    "drug_a": "aspirin",
+    "drug_b": "ibuprofen",
+    "severity": "Moderate",
+    "description": "Ibuprofen may interfere with the irreversible platelet inhibition of low-dose aspirin, reducing its cardioprotective effect.",
+    "management": "If both are needed, take aspirin at least 30 minutes before or 8 hours after ibuprofen. Consider using a different analgesic."
+  },
+  {
+    "drug_a": "metformin",
+    "drug_b": "alcohol",
+    "severity": "Moderate",
+    "description": "Alcohol potentiates the effect of metformin on lactate metabolism and increases the risk of lactic acidosis and hypoglycemia.",
+    "management": "Limit alcohol consumption. Avoid binge drinking. Monitor blood glucose levels more frequently."
+  },
+  {
+    "drug_a": "lisinopril",
+    "drug_b": "ibuprofen",
+    "severity": "Moderate",
+    "description": "NSAIDs reduce the antihypertensive effect of ACE inhibitors and may worsen kidney function, especially in patients with pre-existing renal impairment.",
+    "management": "Monitor blood pressure and renal function. Use the lowest effective NSAID dose for the shortest duration. Consider acetaminophen as alternative."
+  },
+  {
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "severity": "Minor",
+    "description": "Amlodipine may modestly increase atorvastatin plasma concentrations via CYP3A4 inhibition, but the clinical significance is generally low.",
+    "management": "No routine dose adjustment needed. Monitor for muscle-related symptoms (pain, tenderness, weakness)."
+  },
+  {
+    "drug_a": "metformin",
+    "drug_b": "lisinopril",
+    "severity": "Minor",
+    "description": "ACE inhibitors may enhance the blood-glucose-lowering effect of metformin, slightly increasing hypoglycemia risk.",
+    "management": "Monitor blood glucose levels, especially when initiating or adjusting ACE inhibitor doses. Generally well-tolerated."
+  },
+  {
+    "drug_a": "amoxicillin",
+    "drug_b": "methotrexate",
+    "severity": "Major",
+    "description": "Amoxicillin may decrease renal clearance of methotrexate, increasing the risk of methotrexate toxicity (bone marrow suppression, mucositis).",
+    "management": "Monitor methotrexate levels and CBC closely. Consider alternative antibiotics if possible."
+  },
+  {
+    "drug_a": "prednisone",
+    "drug_b": "ibuprofen",
+    "severity": "Moderate",
+    "description": "Concurrent use of corticosteroids and NSAIDs increases the risk of GI ulceration and bleeding synergistically.",
+    "management": "Use gastroprotective therapy (PPI or misoprostol). Monitor for signs of GI bleeding. Use the lowest effective doses."
+  },
+  {
+    "drug_a": "lithium",
+    "drug_b": "lisinopril",
+    "severity": "Major",
+    "description": "ACE inhibitors reduce lithium excretion, potentially causing lithium toxicity (tremor, confusion, renal impairment, seizures).",
+    "management": "Monitor lithium levels closely when starting, stopping, or adjusting ACE inhibitor dose. Reduce lithium dose as needed."
+  },
+  {
+    "drug_a": "lithium",
+    "drug_b": "ibuprofen",
+    "severity": "Major",
+    "description": "NSAIDs decrease renal lithium clearance, increasing lithium levels by 15-50% and risk of toxicity.",
+    "management": "Avoid NSAIDs if possible. If unavoidable, monitor lithium levels closely and reduce dose. Use acetaminophen or aspirin as alternatives."
+  },
+  {
+    "drug_a": "theophylline",
+    "drug_b": "ciprofloxacin",
+    "severity": "Major",
+    "description": "Ciprofloxacin inhibits CYP1A2-mediated metabolism of theophylline, increasing theophylline levels and risk of seizures, arrhythmias.",
+    "management": "Reduce theophylline dose by 30-50% during ciprofloxacin therapy. Monitor theophylline levels. Consider levofloxacin as alternative."
+  },
+  {
+    "drug_a": "phenytoin",
+    "drug_b": "fluconazole",
+    "severity": "Major",
+    "description": "Fluconazole inhibits CYP2C9 metabolism of phenytoin, increasing phenytoin levels and risk of toxicity (nystagmus, ataxia, CNS depression).",
+    "management": "Monitor phenytoin levels closely. Reduce phenytoin dose as needed. Watch for signs of toxicity."
+  },
+  {
+    "drug_a": "carbamazepine",
+    "drug_b": "erythromycin",
+    "severity": "Major",
+    "description": "Erythromycin inhibits CYP3A4 metabolism of carbamazepine, potentially doubling its levels and causing toxicity (dizziness, ataxia, diplopia).",
+    "management": "Avoid combination if possible. If unavoidable, monitor carbamazepine levels and reduce dose. Use azithromycin as alternative."
+  }
+]
