@@ -32,6 +32,11 @@ import {
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+try {
+  process.loadEnvFile(path.join(__dirname, '.env'));
+} catch (error) {
+  console.log('No .env file found or failed to load. Using existing environment variables.');
+}
 const DDINTER_PATH = path.join(__dirname, 'ddinter.json');
 
 // Initialize database
